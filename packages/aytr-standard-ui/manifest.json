@@ -1,0 +1,40 @@
+{
+  "id": "aytr.standard.ui",
+  "name": "Standard UI Components",
+  "version": "1.0.0",
+  "isSystem": true,
+  "components": [
+    {
+      "className": "AButton",
+      "tagName": "ay-button",
+      "runtimePath": "./runtime/AButton.js",
+      "designPath": "./design/AButton.editor.js",
+      "icon": "./design/icons/button.svg",
+      "category": "Standard"
+    },
+    {
+      "className": "APanel",
+      "tagName": "ay-panel",
+      "runtimePath": "./runtime/APanel.js",
+      "designPath": "./design/APanel.editor.js",
+      "icon": "./design/icons/panel.svg",
+      "category": "Layout"
+    },
+    {
+      "className": "AInput",
+      "tagName": "ay-input",
+      "runtimePath": "./runtime/AInput.js",
+      "designPath": "./design/AInput.editor.js",
+      "icon": "./design/icons/input.svg",
+      "category": "Standard"
+    },
+    {
+      "className": "ALabel",
+      "tagName": "ay-label",
+      "runtimePath": "./runtime/ALabel.js",
+      "designPath": "./design/ALabel.editor.js",
+      "icon": "./design/icons/label.svg",
+      "category": "Standard"
+    }
+  ]
+}

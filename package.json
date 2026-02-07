@@ -1,0 +1,80 @@
+{
+  "name": "aytr-studio",
+  "displayName": "Aytr Studio",
+  "description": "Visual RAD tool for Web Components",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aytr-dev/aytr-studio.git"
+  },
+  "engines": {
+    "vscode": "^1.80.0",
+    "node": ">=20.0.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "activationEvents": [
+    "onCustomEditor:aytr.designer"
+  ],
+  "main": "./out/extension.js",
+  "scripts": {
+    "preinstall": "node ../dev-setup/scripts/check-setup.js || exit 0",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package",
+    "lint": "eslint src --ext ts"
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "aytr.designer",
+        "displayName": "Aytr Designer",
+        "selector": [
+          {
+            "filenamePattern": "*.aytr"
+          },
+          {
+            "filenamePattern": "*.base.ts"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "aytr.toggleDesign",
+        "title": "Toggle Design/Code View"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "aytr.toggleDesign",
+        "key": "f12",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "aytr.newForm",
+          "when": "explorerResourceIsFolder",
+          "group": "aytr"
+        }
+      ]
+    }
+  },
+  "dependencies": {
+    "ts-morph": "^20.0.0",
+    "reflect-metadata": "^0.1.13"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0"
+  }
+}

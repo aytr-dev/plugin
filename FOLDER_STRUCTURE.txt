@@ -1,0 +1,61 @@
+Aytr Studio - Complete Folder Structure
+========================================
+
+.
+├── .github/
+│   ├── workflows/
+│   │   └── ci.yml                    # CI/CD workflow
+│   └── ISSUE_TEMPLATE/
+│       ├── bug_report.md             # Bug report template
+│       └── feature_request.md        # Feature request template
+│
+├── src/                              # Extension source code
+│   ├── extension.ts                  # Extension entry point
+│   ├── providers/
+│   │   └── AytrEditorProvider.ts    # Custom editor provider
+│   ├── core/                         # Core engine
+│   │   ├── AytrBaseComponent.ts     # Base component class
+│   │   ├── decorators.ts            # @AytrProp decorator
+│   │   ├── SourceUpdater.ts         # AST code updater
+│   │   ├── PackageLoader.ts         # Package loader
+│   │   ├── layout/
+│   │   │   └── LayoutStrategy.ts     # Layout interfaces
+│   │   └── registry/
+│   │       └── types.ts              # Type definitions
+│   └── designer/                     # React designer UI
+│       ├── components/
+│       │   ├── Canvas.tsx            # Design canvas
+│       │   ├── Palette.tsx           # Component palette
+│       │   └── Inspector.tsx         # Property inspector
+│       ├── hooks/                    # React hooks (empty)
+│       └── utils/                    # Utilities (empty)
+│
+├── packages/                         # Component packages
+│   └── aytr-standard-ui/
+│       ├── manifest.json             # Package manifest
+│       ├── runtime/                  # Production components
+│       │   └── AButton.ts            # Button component
+│       └── design/                   # Design-time metadata
+│           └── icons/                 # Component icons
+│
+├── builtin/                          # System packages
+│   └── aytr-standard-ui/            # (Same structure as packages/)
+│
+├── .cursorrules                      # Cursor AI rules
+├── .gitignore                        # Git ignore rules
+├── package.json                      # Extension manifest
+├── tsconfig.json                     # TypeScript config
+│
+└── Documentation/
+    ├── README.md                     # Main documentation
+    ├── README_STRUCTURE.md           # Structure explanation
+    ├── AYTR_STUDIO_SPEC.md           # Technical specification
+    ├── CURSOR_IMPLEMENTATION_GUIDE.md # Build guide
+    ├── REPOSITORY_STRUCTURE.md        # Repo organization
+    ├── MIGRATION_GUIDE.md            # Setup instructions
+    ├── PROJECT_SUMMARY.md            # Quick reference
+    └── CONTRIBUTING.md               # Contribution guidelines
+
+Generated Files (after build):
+├── out/                              # Compiled JavaScript
+└── node_modules/                     # Dependencies
