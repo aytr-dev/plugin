@@ -1,6 +1,7 @@
 {
   "name": "aytr-studio",
   "displayName": "Aytr Studio",
+  "publisher": "aytr-dev",
   "description": "Visual RAD tool for Web Components",
   "version": "0.1.0",
   "repository": {
@@ -24,6 +25,8 @@
     "compile": "tsc -p ./",
     "watch": "tsc -watch -p ./",
     "package": "vsce package",
+    "install-extension": "npm run compile && npm run package && node scripts/install-extension.js code",
+    "install-extension-cursor": "npm run compile && npm run package && node scripts/install-extension.js cursor",
     "lint": "eslint src --ext ts"
   },
   "contributes": {
@@ -70,11 +73,14 @@
     "reflect-metadata": "^0.1.13"
   },
   "devDependencies": {
+    "@types/react": "^18.2.0",
     "@types/vscode": "^1.80.0",
     "@types/node": "^20.0.0",
+    "react": "^18.2.0",
     "typescript": "^5.0.0",
     "@typescript-eslint/eslint-plugin": "^6.0.0",
     "@typescript-eslint/parser": "^6.0.0",
-    "eslint": "^8.0.0"
+    "eslint": "^8.0.0",
+    "@vscode/vsce": "^2.22.0"
   }
 }

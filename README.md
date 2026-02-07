@@ -19,11 +19,40 @@ In the era of AI-assisted coding, generating logic is fast—but building respon
 
 ## 🚀 Quick Start
 
-### Installation
+### Installation (Super Easy!)
 
-1. Install the Aytr Studio extension from the VS Code Marketplace
-2. Open a folder in VS Code/Cursor
-3. Create a new `.aytr` file or right-click → "New Aytr Form"
+**📦 [Full Installation Guide](docs/INSTALL.md) | [Quick Install](docs/QUICK_INSTALL.md)**
+
+#### ⚡ One-Command Install (Recommended)
+
+**VS Code:**
+```bash
+cd plugin && npm install && npm run install-extension
+```
+
+**Cursor:**
+```bash
+cd plugin && npm install && npm run install-extension-cursor
+```
+
+**What it does:**
+- ✅ Installs dependencies
+- ✅ Compiles TypeScript
+- ✅ Packages extension
+- ✅ Installs automatically
+
+**Then:** Reload VS Code/Cursor (`Ctrl+R` / `Cmd+R`)
+
+#### 📦 From Marketplace (Coming Soon)
+
+1. Open Extensions (`Ctrl+Shift+X` / `Cmd+Shift+X`)
+2. Search "Aytr Studio"
+3. Click Install
+
+### After Installation
+
+1. Create a new `.aytr` file or right-click → "New Aytr Form"
+2. Start designing!
 
 ### Your First Form
 
@@ -156,9 +185,20 @@ aytr-studio/
 
 See [LICENSE](LICENSE) for details.
 
+## 📚 Documentation
+
+All documentation is in the [`docs/`](docs/) folder:
+
+- **[Installation Guide](docs/INSTALL.md)** - Complete installation instructions
+- **[Quick Install](docs/QUICK_INSTALL.md)** - One-command installation
+- **[Technical Specification](docs/AYTR_STUDIO_SPEC.md)** - Complete technical spec
+- **[Implementation Guide](docs/CURSOR_IMPLEMENTATION_GUIDE.md)** - Step-by-step build guide
+- **[Contributing](docs/CONTRIBUTING.md)** - Contribution guidelines
+- **[Project Structure](docs/README_STRUCTURE.md)** - Folder structure explained
+
 ## 🤝 Contributing
 
-Contributions welcome! Please read our [contributing guidelines](CONTRIBUTING.md).
+Contributions welcome! Please read our [contributing guidelines](docs/CONTRIBUTING.md).
 
 ## 🌐 Links
 
